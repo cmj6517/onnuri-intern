@@ -844,6 +844,24 @@ table {
   font-weight: 700;
   letter-spacing: -0.02em;
 }
+.logo--dbhitek {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.logo--hanamicron {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.logo--jusung {
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+.logo--eo {
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
 .logo__sup {
   font-size: 11px;
   letter-spacing: 0.16em;
@@ -2432,6 +2450,9 @@ table {
   .logo--deepx,
   .logo--furiosa {
     font-size: 15px;
+  }
+  .logo--dbhitek {
+    font-size: 16px;
   }
   .logo--lotvac {
     font-size: 13px;
