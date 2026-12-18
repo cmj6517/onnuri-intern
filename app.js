@@ -407,8 +407,13 @@
           if (!res.ok) throw new Error("HTTP " + res.status);
           return res.json();
         })
-        .then(function () {
-          showDone();
+        .then(function (data) {
+          // FormSubmit은 접수 거부 시에도 200을 반환하므로 success 값을 함께 확인한다
+          if (data && String(data.success) === "true") {
+            showDone();
+          } else {
+            throw new Error("submission_rejected");
+          }
         })
         .catch(function () {
           setError(
