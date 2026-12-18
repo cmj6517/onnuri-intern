@@ -752,7 +752,7 @@ table {
 .marquee__track {
   display: flex;
   width: max-content;
-  animation: marquee 46s linear infinite;
+  animation: marquee 72s linear infinite;
 }
 .marquee:hover .marquee__track {
   animation-play-state: paused;
@@ -811,11 +811,38 @@ table {
 .logo:hover {
   color: var(--navy-700);
 }
-.logo--fims {
+.logo--pims {
   font-family: "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   font-weight: 800;
   font-size: 22px;
+}
+.logo--hynix {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+.logo--hanmi {
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+.logo--deepx {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+.logo--furiosa {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.logo--wonik {
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 .logo__sup {
   font-size: 11px;
@@ -2393,14 +2420,17 @@ table {
     font-size: 18px;
     height: 38px;
   }
-  .logo--fims {
+  .logo--pims {
     font-size: 19px;
   }
   .logo--samsung,
-  .logo--lotte {
+  .logo--lotte,
+  .logo--hynix {
     font-size: 17px;
   }
-  .logo--celltrion {
+  .logo--celltrion,
+  .logo--deepx,
+  .logo--furiosa {
     font-size: 15px;
   }
   .logo--lotvac {
